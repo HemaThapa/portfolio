@@ -13,12 +13,13 @@ const HomePage = () => {
         <div className="w-full md:w-2/5 p-0 md:p-5 lg:py-1 lg:px-8">
           <Profile />
         </div>
-        <div className="w-full md:w-3/5 p-0 md:p-4 lg:p-6 text-left">
+        <div className="w-full md:w-3/5 p-8 md:p-4 lg:p-9 text-left">
           <Hero />
           <Experience />
           <Projects />
-          <Education />
           <Tools />
+          <Education />
+         
         </div>
       </div>
     </div>

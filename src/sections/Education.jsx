@@ -3,20 +3,20 @@ import { GraduationCap } from "lucide-react";
 
 const education = [
   {
-    degree: "UI/UX Design Certification",
-    institution: "Interaction Design Foundation",
-    location: "Online",
-    period: "2018 - 2019",
-    description:
-      "Gained hands-on experience in UX research, prototyping, wireframing, and usability testing, focusing on designing seamless, user-friendly digital experiences.",
+    degree: "Masters of Computer Application",
+    institution: "Indira Gandhi National Open University",
+    location: "New Delhi",
+    period: "2024 - present",
+  //   description:
+  //     "Gained hands-on experience in UX research, prototyping, wireframing, and usability testing, focusing on designing seamless, user-friendly digital experiences.",
   },
   {
-    degree: "Bachelor of Design in Interaction Design",
-    institution: "National University of Singapore",
-    location: "Singapore",
-    period: "2015 - 2017",
-    description:
-      "Completed a comprehensive program focused on designing user-centered digital products, integrating aesthetics and functionality through practical interaction design principles.",
+    degree: "PG Diploma in Computer Applications",
+    institution: "Indira Gandhi National Open University",
+    location: "New Delhi",
+    period: "2022 - 2024",
+    // description:
+    //   "Completed a comprehensive program focused on designing user-centered digital products, integrating aesthetics and functionality through practical interaction design principles.",
   },
 ];
 

@@ -3,26 +3,20 @@ import { Briefcase } from "lucide-react";
 
 const experiences = [
   {
-    role: "Framer & UI/UX Designer",
-    company: "Circlum Tech",
-    period: "2023 - Present",
+    role: "Software Developer",
+    company: "NuralTech",
+    period: "2022 - Present",
     description:
-      "Designing interactive prototypes with Framer, focusing on seamless user experiences and scalable solutions through user feedback and collaboration.",
+      "Building scalable RESTful APIs and modular web applications using ASP.NET Core, MVC, and React.js, optimizing database performance with SQL Server, and enhancing user experience through responsive, efficient front-end solutions.",
   },
   {
-    role: "UI/UX Designer",
-    company: "CoreOS",
-    period: "2021 - 2023",
+    role: "Web Developer Intern",
+    company: "India Habitat Center",
+    period: "2021 - 2022",
     description:
-      "Created intuitive web and mobile designs, conducted user research, and collaborated with developers to ensure consistent and functional design delivery.",
+      "Developing and upgrading software infrastructure to improve efficiency and streamline event bookings, engineering an online event booking system to boost registrations and reduce errors, and creating responsive web layouts to enhance user engagement.",
   },
-  {
-    role: "Graphics Designer",
-    company: "Pixel Square",
-    period: "2020 - 2021",
-    description:
-      "Designed marketing assets, UI components, and brand visuals, enhancing digital campaigns and overall visual identity through creative collaboration.",
-  },
+ 
 ];
 
 const Experience = () => {

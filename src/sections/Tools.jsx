@@ -15,53 +15,58 @@ import {
 } from "lucide-react";
 
 const toolsData = {
-  frontend: [
-    { name: "React", category: "Framework", icon: Globe },
-    { name: "Next.js", category: "Framework", icon: Globe },
-    { name: "Vue.js", category: "Framework", icon: Globe },
-    { name: "TypeScript", category: "Language", icon: Code },
+  languages: [
+    { name: "C#", category: "Language", icon: Code },
     { name: "JavaScript", category: "Language", icon: Code },
-    { name: "HTML5", category: "Markup", icon: FileText },
-    { name: "CSS3", category: "Styling", icon: Palette },
-    { name: "Tailwind CSS", category: "Styling", icon: Palette },
-    { name: "Sass", category: "Styling", icon: Palette },
-    { name: "Figma", category: "Design", icon: Palette },
-    { name: "Adobe XD", category: "Design", icon: Palette },
+    { name: "PHP", category: "Language", icon: Code },
+    { name: "SQL", category: "Language", icon: Server },
+    { name: "MySQL", category: "Language", icon: Server },
+    { name: "OOPs", category: "Language", icon: Code },
+
   ],
   backend: [
-    { name: "Node.js", category: "Runtime", icon: Server },
-    { name: "Express.js", category: "Framework", icon: Server },
-    { name: "Python", category: "Language", icon: Code },
-    { name: "Django", category: "Framework", icon: Server },
-    { name: "FastAPI", category: "Framework", icon: Server },
-    { name: "PostgreSQL", category: "Database", icon: Database },
-    { name: "MongoDB", category: "Database", icon: Database },
-    { name: "Redis", category: "Database", icon: Database },
-    { name: "Docker", category: "DevOps", icon: Settings },
-    { name: "AWS", category: "Cloud", icon: Cloud },
-    { name: "Firebase", category: "Backend", icon: Cloud },
+    { name: "ASP.NET", category: "Framework", icon: Server },
+    { name: "Entity Framework", category: "Framework", icon: Server },
+    { name: "ADO.NET", category: "Framework", icon: Server },
+    { name: "React JS", category: "Framework", icon: Globe },
+    { name: "Tailwind CSS", category: "Framework", icon: Server },
+    { name: "MVC Frameworks (C# ,MVC, Yii2,Laravel 9)", category: "Framework", icon: Server },
+
+
+
+    // { name: "Node.js", category: "Runtime", icon: Server },
+    // { name: "Express.js", category: "Framework", icon: Server },
+    // { name: "Python", category: "Language", icon: Code },
+    // { name: "Django", category: "Framework", icon: Server },
+    // { name: "FastAPI", category: "Framework", icon: Server },
+    // { name: "PostgreSQL", category: "Database", icon: Database },
+    // { name: "MongoDB", category: "Database", icon: Database },
+    // { name: "Redis", category: "Database", icon: Database },
+    // { name: "Docker", category: "DevOps", icon: Settings },
+    // { name: "AWS", category: "Cloud", icon: Cloud },
+    // { name: "Firebase", category: "Backend", icon: Cloud },
   ],
   tools: [
     { name: "Git", category: "Version Control", icon: GitBranch },
     { name: "GitHub", category: "Version Control", icon: GitBranch },
     { name: "VS Code", category: "Editor", icon: Monitor },
-    { name: "Webpack", category: "Build Tool", icon: Settings },
     { name: "Vite", category: "Build Tool", icon: Settings },
-    { name: "ESLint", category: "Linting", icon: Code },
-    { name: "Prettier", category: "Formatting", icon: Code },
-    { name: "Jest", category: "Testing", icon: TestTube },
-    { name: "Cypress", category: "Testing", icon: TestTube },
     { name: "Postman", category: "API Testing", icon: TestTube },
-    { name: "Notion", category: "Productivity", icon: FileText },
+    // { name: "Webpack", category: "Build Tool", icon: Settings },
+    // { name: "ESLint", category: "Linting", icon: Code },
+    // { name: "Prettier", category: "Formatting", icon: Code },
+    // { name: "Jest", category: "Testing", icon: TestTube },
+    // { name: "Cypress", category: "Testing", icon: TestTube },
+    // { name: "Notion", category: "Productivity", icon: FileText },
   ],
 };
 
 const Tools = () => {
-  const [activeTab, setActiveTab] = useState("frontend");
+  const [activeTab, setActiveTab] = useState("languages");
 
   const tabs = [
-    { id: "frontend", label: "Frontend" },
-    { id: "backend", label: "Backend" },
+    { id: "languages", label: "Languages" },
+    { id: "backend", label: "Frameworks & Libraries" },
     { id: "tools", label: "Tools" },
   ];
 

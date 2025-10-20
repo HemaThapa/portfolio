@@ -3,8 +3,8 @@ import { FolderOpen, ExternalLink } from "lucide-react";
 
 const projects = [
   {
-    title: "HelloBot",
-    category: "SaaS & Startup",
+    title: "TravelWithD",
+    category: "Travel Agency",
     url: "#",
     // pages: "8 Pages",
     image:
@@ -13,8 +13,8 @@ const projects = [
       "A comprehensive SaaS platform for automated customer support with AI-powered chatbot integration.",
   },
   {
-    title: "Flexisoft",
-    category: "SaaS & Startup",
+    title: "JaksTravels",
+    category: "Travel Agency",
     url: "#",
     // pages: "6 Pages",
     image:
@@ -23,8 +23,8 @@ const projects = [
       "Flexible software management solution designed for modern businesses and startups.",
   },
   {
-    title: "Excludia",
-    category: "Digital Agency",
+    title: "ShopzInn",
+    category: "E-commerce",
     url: "#",
     // pages: "8 Pages",
     image:
@@ -32,16 +32,16 @@ const projects = [
     description:
       "Full-service digital agency website showcasing creative design and development capabilities.",
   },
-  {
-    title: "CryptoraHub",
-    category: "Crypto & Web3",
-    url: "#",
-    // pages: "37 Pages",
-    image:
-      "https://images.unsplash.com/photo-1639762681485-074b7f938ba0?w=400&h=300&fit=crop",
-    description:
-      "Comprehensive cryptocurrency platform with advanced trading features and portfolio management.",
-  },
+  // {
+  //   title: "CryptoraHub",
+  //   category: "Crypto & Web3",
+  //   url: "#",
+  //   // pages: "37 Pages",
+  //   image:
+  //     "https://images.unsplash.com/photo-1639762681485-074b7f938ba0?w=400&h=300&fit=crop",
+  //   description:
+  //     "Comprehensive cryptocurrency platform with advanced trading features and portfolio management.",
+  // },
 ];
 
 const Projects = () => {
@@ -99,11 +99,11 @@ const Projects = () => {
         ))}
       </div>
 
-      <div className="mt-8 text-center">
+      {/* <div className="mt-8 text-center">
         <button className="px-6 py-3 bg-gray-800/50 border border-gray-600 rounded-lg text-white hover:border-gray-400 hover:bg-gray-700/50 transition-colors">
           Load More
         </button>
-      </div>
+      </div> */}
     </section>
   );
 };
